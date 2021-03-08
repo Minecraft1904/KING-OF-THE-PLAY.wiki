@@ -1,4 +1,4 @@
-# Sei auch ein Programmiere!
+# Sei auch ein Programmierer!
 
 ## Programmiere mit C-Sharp, Java, Python und weiteren Sprachen!
 ## Du kannst auch mit Unity, MonoGame, Godot, Stride, Wave Engine, FlatRedBall und mit CRYENGINE
